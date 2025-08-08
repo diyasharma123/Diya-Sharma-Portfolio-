@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diya Sharma | Software Developer & Penetration Tester</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #181818, #2a2a2a);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+      background: #121212;
+      border-bottom: 1px solid #444;
+      flex-wrap: wrap;
+      animation: slideDown 1s ease-out;
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-100%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #0ff;
+      animation: fadeIn 1.5s;
+    }
+    nav ul {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      flex-wrap: wrap;
+      animation: fadeIn 1.5s ease-in 0.3s;
+    }
+    nav a {
+      text-decoration: none;
+      color: #ccc;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #0ff;
+    }
+    .contact-btn {
+      padding: 0.5rem 1rem;
+      background: #0ff;
+      color: #000;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .contact-btn:hover {
+      background: transparent;
+      border: 1px solid #0ff;
+      color: #0ff;
+    }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 5rem 2rem;
+      background: #1c1c1c;
+      animation: fadeInUp 2s ease-out;
+    }
+    @keyframes fadeInUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .hero h1 {
+      font-size: 3rem;
+      color: #fff;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #aaa;
+      margin-bottom: 1.5rem;
+      max-width: 600px;
+    }
+    .btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btns a {
+      padding: 0.75rem 1.5rem;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .btn-email {
+      background: #0ff;
+      color: #000;
+    }
+    .btn-download {
+      border: 1px solid #0ff;
+      color: #0ff;
+    }
+    .btns a:hover {
+      transform: scale(1.05);
+    }
+    .about {
+      background: #2a2a2a;
+      padding: 4rem 2rem;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+    .about h2 {
+      color: #0ff;
+      margin-bottom: 1rem;
+    }
+    .about p {
+      color: #ccc;
+      max-width: 700px;
+      margin: auto;
+      font-size: 1rem;
+    }
+    .skills-bar {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+      background: #121212;
+      flex-wrap: wrap;
+      animation: zoomIn 1.5s ease-out;
+    }
+    @keyframes zoomIn {
+      from { transform: scale(0.5); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .skills-bar img {
+      height: 40px;
+      transition: transform 0.3s;
+    }
+    .skills-bar img:hover {
+      transform: scale(1.3);
+    }
+    .experience {
+      background: #181818;
+      padding: 4rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 2s;
+    }
+    .exp-years {
+      font-size: 4rem;
+      font-weight: 600;
+      color: #0ff;
+    }
+    .exp-details {
+      max-width: 600px;
+      text-align: center;
+    }
+    .exp-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .roles {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+    .role {
+      background: #2a2a2a;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      min-width: 150px;
+      text-align: center;
+      border: 1px solid #0ff2;
+      transition: transform 0.3s;
+    }
+    .role:hover {
+      transform: translateY(-5px);
+    }
+    .projects {
+      background: #1c1c1c;
+      padding: 4rem 2rem;
+      animation: fadeIn 2s ease-in-out;
+    }
+    .projects h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #0ff;
+    }
+    .projects-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .project-card {
+      background: #2a2a2a;
+      padding: 2rem;
+      border-radius: 15px;
+      text-align: center;
+      width: 300px;
+      transition: transform 0.3s;
+      border: 1px solid #0ff2;
+    }
+    .project-card:hover {
+      transform: translateY(-10px);
+    }
+    .project-card .icon {
+      font-size: 2rem;
+      color: #0ff;
+      margin-bottom: 1rem;
+    }
+    .project-card h3 {
+      margin-bottom: 0.5rem;
+      color: #fff;
+    }
+    .project-card p {
+      color: #ccc;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+    .project-card a {
+      color: #0ff;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact {
+      padding: 4rem 2rem;
+      background: #2a2a2a;
+      text-align: center;
+    }
+    .contact h2 {
+      color: #0ff;
+      margin-bottom: 1rem;
+    }
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      max-width: 350px;
+      margin: auto;
+      gap: 1rem;
+    }
+    .contact input,
+    .contact textarea {
+      padding: 0.6rem;
+      border-radius: 5px;
+      border: none;
+      font-size: 0.95rem;
+    }
+    .contact button {
+      padding: 0.75rem;
+      background: #0ff;
+      border: none;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #121212;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    .floating-quote {
+      position: fixed;
+      bottom: 10px;
+      left: 10px;
+      background: #0ff2;
+      color: #000;
+      padding: 0.75rem 1.25rem;
+      font-weight: 500;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #0ff4;
+      font-size: 0.9rem;
+      animation: scrollMessage 15s linear infinite;
+      white-space: nowrap;
+    }
+    .socials {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .socials a {
+      color: #0ff;
+      font-size: 1.2rem;
+      text-decoration: none;
+    }
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .exp-years {
+        font-size: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Diya Sharma</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#Experience">Experience</a></li>
+        <li><a href="#Projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="contact-btn">Contact</a>
+  </header>
+
+  <section class="hero">
+    <h1>Hello! I'm Diya Sharma</h1>
+    <p>Software Developer & Penetration Tester with a passion for cybersecurity and building secure digital systems.</p>
+    <div class="btns">
+      <a href="mailto:diya@example.com" class="btn-email">Email me</a>
+      <a href="Diya_Sharma_CV.pdf" class="btn-download" target="_blank">Download CV</a>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>I’m a third-year Computer Science student with a specialization in Cybersecurity & Technology Innovation. As a passionate developer and ethical hacker, I love blending creativity with secure code to build meaningful tech solutions.</p>
+  </section>
+
+  <div class="skills-bar" id="skills">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  </div>
+
+  <section class="experience" id="Experience">
+    <div class="exp-years">2+</div>
+    <div class="exp-details">
+      <div class="exp-title">Years of Experience</div>
+      <p>Developing secure software and conducting penetration testing for web applications and networks.</p>
+      <div class="roles">
+        <div class="role">Software Developer</div>
+        <div class="role">Penetration Tester</div>
+        <div class="role">Entrepreneur</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="Projects">
+    <h2>Project Work</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="icon"><i class="fas fa-tasks"></i></div>
+        <h3>Task Bar Utility</h3>
+        <p>Linux utility with real-time task monitoring & logs for security auditing.</p>
+        <a href="https://github.com/diyasharma123">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <div class="icon"><i class="fas fa-cloud"></i></div>
+        <h3>BeanCloud</h3>
+        <p>Coffee brewing system integrated with cloud health data via IoT.</p>
+        <a href="https://github.com/diyasharma123">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <div class="icon"><i class="fas fa-list-check"></i></div>
+        <h3>To-Do App</h3>
+        <p>Task manager with add, edit, delete & filter functionality using JS.</p>
+        <a href="https://github.com/diyasharma123">View Project</a>
+      </div>
+    </div>
+  </section>
+  </div>
+
+ 
+
+  <div class="floating-quote">
+    "Creating security with creativity — your digital safety is my priority."
+  </div>
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Diya Sharma | Cybersecurity Portfolio</p>
+    <div class="socials">
+      <a href="https://github.com/diyasharma123" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://linkedin.com/in/diya-sharma-4ab251232" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:diyasharma27200204@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </footer>
+</body>
+</html>

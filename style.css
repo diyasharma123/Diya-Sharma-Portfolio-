@@ -1,0 +1,84 @@
+/* Profile Image */
+.profile-pic {
+  width: 140px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 0 0 15px #00ffc8;
+}
+
+/* Contact Button */
+.contact-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00ffc8;
+  color: #000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.contact-btn:hover {
+  background: #00cfa8;
+}
+
+/* Resume Button */
+.resume-btn {
+  background: #00ffc8;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: #000;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.resume-btn:hover {
+  background: #00d4a6;
+}
+
+/* Skill Bars */
+.skills .skill-bar {
+  margin: 20px 0;
+}
+
+.skills .bar {
+  background: #2e2e2e;
+  height: 10px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.skills .progress {
+  height: 10px;
+  background: #00ffc8;
+  width: 0;
+  animation: growBar 2s forwards;
+}
+
+.progress.html { width: 90%; }
+.progress.js { width: 80%; }
+.progress.python { width: 85%; }
+.progress.db { width: 75%; }
+
+@keyframes growBar {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Footer Icons */
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+.footer-icons img {
+  width: 24px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s;
+}
+.footer-icons img:hover {
+  transform: scale(1.2);
+}
+
+
